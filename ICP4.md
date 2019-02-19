@@ -2,11 +2,16 @@
 ### 1 . Implementing Naïve Bayes method using scikit-learn library
 ### Code Screenshots
 
+We have used the iris data for this test case.We will divide the data into two parts that is training data and test data.We will fit the training data in our model and then we test the model using our test data through which we can find the accuracy of our model.
+
+Here we have used our data to test Naive Bayes model and provide its accuracy.
 ![](https://github.com/bhargavi1411/ICP_Python/blob/master/ICP4/screenshots/task_1%20Code_1.PNG?raw=true)
 
 ![](https://github.com/bhargavi1411/ICP_Python/blob/master/ICP4/screenshots/task_1%20Code_2.PNG?raw=true)
 
 ### Output Screenshots
+
+It gave an accuracy score of 0.966666 for iris data on Naive Bayes model.
 
 ![](https://github.com/bhargavi1411/ICP_Python/blob/master/ICP4/screenshots/task1.output.png?raw=true)
 
